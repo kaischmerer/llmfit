@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.26](https://github.com/AlexsJones/llmfit/compare/v1.1.25...v1.1.26) (2026-12-14)
+
+
+### Features
+
+* **cluster:** place several different models on one cluster ([#1380](https://github.com/AlexsJones/llmfit/issues/1380)) ([0f89d40](https://github.com/AlexsJones/llmfit/commit/0f89d40c83fe91223753b9d3e34841de4b829fe3))
+
 ## [1.1.25](https://github.com/AlexsJones/llmfit/compare/v1.1.24...v1.1.25) (2026-12-14)
 
 
